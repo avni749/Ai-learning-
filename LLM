@@ -1,0 +1,49 @@
+.LLM --> (Large Language Model) == It is just like brain because it learns patterns and uses those patterns to generate responses. Predict the next word. It is also not the databases.
+
+.Tokens --> Small chunks of text that LLM read and write. 3 charc = 1 tokens,3/4 word = token.
+
+.Why tokens matter -->per million tokens for both input and output.
+1.Cost 
+2.Limits / Memory 
+3.Speed
+
+.Context / Context Window --> Context means the information available to an LLM that helps it understand what you are asking and generate a relevant response.
+A context window is the maximum amount of information (measured in tokens) that an LLM can process within a single interaction or request.
+
+.Hallunication --> Hallucination means when an LLM generates information that sounds correct, confident and meaningful but is actually false, inaccurate, or unsupported.
+Ex - Mata v. Avianca(2023). | Air Canada chatbot(2024)
+
+.How to reduce Hallunication :-
+
+1.Source Material --> An LLM may not have the exact information needed to answer your question. If you provide trusted source material, it can use that information as context instead of relying only on its previously learned knowledge.
+
+2.Web Search --> Allow the LLM application to search the internet for relevant and updated information before generating an answer.
+
+3.Tell the user "I don't know" if you don't know
+
+4.Ask for sources, then open and verify them yourself
+Ask the LLM to provide references for its factual claims, then independently check whether those sources actually support the answer.
+
+5.Never Blindly trust Ai (medical,legal,Finance)
+
+.How to Choose a Model :- 
+1.How hard is the task?
+2.How fast do I need it?
+3.What is my budget?
+4.How much context do I need?
+5.What input do i need? (text,image,video)
+6.How private is your data?
+
+Everyday Ai tool to use:-
+1.Chatgpt
+2.Claude/Claude code 
+3.n8n
+4.Eleven labs
+5.Lovable
+6.Openart
+7.Manus
+8.muse 
+
+
+
+ 
